@@ -1,0 +1,93 @@
+# ============================================================
+# Viet Roads .gitignore
+# ============================================================
+
+# ---------- Godot 4 ----------
+# Import cache and editor state (regenerated automatically).
+# Do NOT ignore the *.import and *.uid files next to your assets:
+# they must be committed.
+.godot/
+
+# Android build template folder created by "Install Android Build Template".
+# Remove this line if you decide to customize and commit the Android build.
+/android/
+
+# Exports and build output
+/build/
+/export/
+/exports/
+*.apk
+*.aab
+*.pck
+*.exe
+*.x86_64
+*.dmg
+
+# Signing keys and secrets. Never commit these.
+*.keystore
+*.jks
+*.p12
+*.pem
+.env
+.env.*
+export_credentials.cfg
+
+# Godot generated translation files
+*.translation
+
+# ---------- Map data and tooling ----------
+# Raw downloads and caches are large and can be re-fetched.
+# Processed region packs under data/regions/ ARE committed (via Git LFS).
+/data/raw/
+/data/cache/
+/tools/cache/
+/tools/output/
+*.osm.pbf
+*.pbf
+*.hgt
+
+# ---------- Python (tools/) ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---------- Blender ----------
+# Keep *.blend source files, ignore automatic backups.
+*.blend1
+*.blend2
+
+# ---------- Editors and IDEs ----------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- Operating systems ----------
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux
+.directory
+.Trash-*
+
+# ---------- Misc ----------
+*.log
+*.tmp
+*.bak
+/tmp/
