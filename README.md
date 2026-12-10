@@ -20,7 +20,6 @@ You will start behind the wheel of a **truck**. Later versions aim to add **buse
 - **Runs on modest hardware.** A low-poly, PS2-era look (think GTA: San Andreas) so that old laptops and low-end Android phones can play. Powerful machines get optional extra quality settings.
 - **Built by the community.** You do not need to be a programmer to help. Mapping a region, making a model or testing a build all count.
 - **Free and open.** Code under GPL-3.0, assets under CC BY-SA 4.0.
-- **Made by people.** We do not accept AI-generated code. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Planned features
 
@@ -72,7 +71,6 @@ Then open `project.godot` with **Godot 4.7.2** (the standard, non-.NET build) on
 
 All kinds of help are welcome: code, 3D models, textures, sound, map data, testing, documentation and translation. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. In short:
 
-- Pull requests must **not** contain AI-generated code.
 - Every commit must be signed off (`git commit -s`), following the Developer Certificate of Origin.
 - Please be kind. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 

@@ -22,35 +22,12 @@ Look for issues labelled `good first issue` if you are new.
 2. For anything bigger than a small fix, **open an issue first** and describe what you want to do. This avoids wasted effort if the idea does not fit the project.
 3. Starting a new map region? Open an issue to claim it so two people do not map the same area.
 
-## Our AI policy
-
-**We do not accept AI-generated code.**
-
-Pull requests must not contain code that was written, in whole or in part, by generative AI tools. This includes large language models, AI chat assistants, AI coding agents and AI tools that generate blocks of code for you. It applies even if you reviewed or edited the output afterwards.
-
-What is fine:
-
-- Deterministic developer tools: compilers, linters, formatters, refactoring tools and ordinary symbol autocompletion.
-- Learning. What you ask a tool in order to understand a concept is your own business, as long as you write the code you submit yourself and do not paste or adapt generated code.
-
-**Assets:** the same rule applies to models, textures and audio. Submit only work that is your own or that comes from a source with a compatible license, and do not submit AI-generated assets.
-
-<!-- MAINTAINER DECISION: the asset paragraph above is a stricter default. If you decide to allow AI-generated assets, change it here and in CONTRIBUTING.vi.md. -->
-
-**Documentation and translations** are not covered by this policy, but they should be reviewed by someone who is fluent in the language.
-
-**Why?** Mainly because of uncertainty about the copyright and licensing of AI output, and because we want a human-made project in which people understand every line they maintain.
-
-**How this is enforced.** We cannot reliably detect AI-generated code, so this policy rests on your honesty. Signing off your commits (see below) is your statement that you followed it. Maintainers may ask you to explain parts of your change. A contribution found to break this policy will be closed, and repeated violations can lead to a ban. If you are unsure whether a tool counts, ask in your pull request before submitting.
-
 ## Developer Certificate of Origin (DCO)
 
 Every commit must carry a `Signed-off-by` line. By adding it, you certify the [Developer Certificate of Origin 1.1](https://developercertificate.org/), in short:
 
 - You wrote the contribution, or otherwise have the right to submit it under this project's license; and
 - You understand that the contribution and your sign-off are public and are kept permanently.
-
-In this project, your sign-off also certifies that your code contains **no AI-generated code**, as described above.
 
 Sign off by committing with `-s`:
 

@@ -24,35 +24,12 @@ Nếu bạn mới tham gia, hãy tìm các issue có nhãn `good first issue`.
 2. Với việc lớn hơn một sửa lỗi nhỏ, hãy **mở issue trước** và mô tả điều bạn muốn làm. Làm vậy tránh mất công vô ích nếu ý tưởng không hợp với dự án.
 3. Muốn dựng một vùng bản đồ mới? Hãy mở issue để "giữ chỗ", tránh hai người cùng dựng một khu vực.
 
-## Chính sách về AI
-
-**Chúng tôi không chấp nhận code do AI sinh ra.**
-
-Pull request không được chứa code do công cụ AI tạo sinh viết ra, toàn bộ hay một phần. Điều này bao gồm mô hình ngôn ngữ lớn, trợ lý AI dạng chat, agent AI viết code và các công cụ AI sinh ra từng khối code cho bạn. Quy định áp dụng kể cả khi bạn đã xem lại hoặc sửa kết quả sau đó.
-
-Những gì được phép:
-
-- Công cụ lập trình mang tính xác định: trình biên dịch, linter, formatter, công cụ refactor và gợi ý tên (autocomplete) thông thường.
-- Tự học. Bạn hỏi công cụ gì để hiểu một khái niệm là việc của bạn, miễn là code bạn nộp do chính bạn viết, không dán hay chỉnh sửa lại code do AI sinh ra.
-
-**Asset:** quy tắc tương tự áp dụng cho model, texture và âm thanh. Chỉ nộp sản phẩm do chính bạn làm hoặc lấy từ nguồn có giấy phép tương thích, và không nộp asset do AI sinh ra.
-
-<!-- QUYẾT ĐỊNH CỦA NGƯỜI QUẢN LÝ: đoạn về asset ở trên là mặc định chặt hơn. Nếu bạn quyết định cho phép asset do AI sinh ra, hãy sửa ở đây và trong CONTRIBUTING.md. -->
-
-**Tài liệu và bản dịch** không thuộc phạm vi chính sách này, nhưng nên được người thành thạo ngôn ngữ đó xem lại.
-
-**Vì sao?** Chủ yếu vì chưa rõ ràng về bản quyền và giấy phép của sản phẩm do AI sinh ra, và vì chúng tôi muốn một dự án do con người làm ra, nơi mọi người hiểu từng dòng mình bảo trì.
-
-**Thực thi thế nào.** Chúng tôi không thể phát hiện chắc chắn code do AI sinh ra, nên chính sách này dựa vào sự trung thực của bạn. Việc ký xác nhận commit (xem bên dưới) là lời cam kết rằng bạn đã tuân thủ. Người bảo trì có thể yêu cầu bạn giải thích các phần trong thay đổi của mình. Đóng góp vi phạm sẽ bị đóng, và vi phạm lặp lại có thể bị cấm tham gia. Nếu không chắc một công cụ có thuộc diện bị cấm hay không, hãy hỏi trong pull request trước khi nộp.
-
 ## Developer Certificate of Origin (DCO)
 
 Mỗi commit phải có dòng `Signed-off-by`. Khi thêm dòng này, bạn xác nhận [Developer Certificate of Origin 1.1](https://developercertificate.org/), tóm tắt là:
 
 - Bạn là người viết ra đóng góp đó, hoặc có quyền nộp nó theo giấy phép của dự án; và
 - Bạn hiểu rằng đóng góp cùng chữ ký của bạn là công khai và được lưu giữ vĩnh viễn.
-
-Trong dự án này, chữ ký của bạn còn xác nhận rằng code của bạn **không có code do AI sinh ra**, như mô tả ở trên.
 
 Ký bằng cách commit với `-s`:
 

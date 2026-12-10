@@ -22,7 +22,6 @@ Bạn sẽ bắt đầu với một chiếc **xe tải**. Các phiên bản sau 
 - **Chạy được trên máy yếu.** Đồ họa low-poly kiểu thời PS2 (như GTA: San Andreas) để laptop cũ và điện thoại Android cấu hình thấp vẫn chơi được. Máy mạnh có thêm các tùy chọn chất lượng cao hơn.
 - **Do cộng đồng xây dựng.** Bạn không cần là lập trình viên mới giúp được. Dựng một vùng bản đồ, làm một model hay thử nghiệm một bản build đều là đóng góp.
 - **Tự do và mở.** Code theo GPL-3.0, asset theo CC BY-SA 4.0.
-- **Do con người làm.** Dự án không chấp nhận code do AI sinh ra. Xem [CONTRIBUTING.vi.md](CONTRIBUTING.vi.md).
 
 ## Tính năng dự kiến
 
@@ -74,7 +73,6 @@ Sau đó, khi `project.godot` đã có trong repo, hãy mở nó bằng **Godot 
 
 Mọi hình thức giúp sức đều được chào đón: code, model 3D, texture, âm thanh, dữ liệu bản đồ, kiểm thử, tài liệu và dịch thuật. Vui lòng đọc [CONTRIBUTING.vi.md](CONTRIBUTING.vi.md) trước khi mở pull request. Tóm tắt:
 
-- Pull request **không** được chứa code do AI sinh ra.
 - Mỗi commit phải có chữ ký xác nhận (`git commit -s`) theo Developer Certificate of Origin.
 - Hãy cư xử tử tế. Xem [CODE_OF_CONDUCT.vi.md](CODE_OF_CONDUCT.vi.md).
 
